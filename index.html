@@ -85,6 +85,12 @@
       text-underline-offset: 5px;
     }
 
+    .hero > *,
+    .about-grid > *,
+    .project-grid > * {
+      min-width: 0;
+    }
+
     .hero {
       display: grid;
       grid-template-columns: 1.15fr 1fr;
@@ -96,7 +102,7 @@
     .eyebrow {
       margin: 0 0 16px;
       color: var(--accent);
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 700;
       letter-spacing: 2px;
       text-transform: uppercase;
@@ -170,7 +176,7 @@
       justify-content: space-between;
       align-items: center;
       gap: 12px;
-      font-size: 10px;
+      font-size: 12px;
       letter-spacing: 1.6px;
       font-weight: 700;
     }
@@ -257,6 +263,11 @@
       color: var(--muted);
     }
 
+    .about-grid .eyebrow {
+      margin-bottom: 12px;
+      color: var(--accent);
+    }
+
     .learning-list {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -304,7 +315,7 @@
       border-radius: 20px;
       background: #ecf3ea;
       color: #386547;
-      font-size: 10px;
+      font-size: 12px;
     }
 
     .status.progress {
@@ -336,7 +347,7 @@
       border: 1px solid var(--line);
       border-radius: 4px;
       color: var(--muted);
-      font-size: 10px;
+      font-size: 12px;
     }
 
     .closing {
@@ -366,7 +377,7 @@
       padding-block: 20px;
       border-top: 1px solid var(--line);
       color: var(--muted);
-      font-size: 11px;
+      font-size: 12px;
     }
 
     footer p {
@@ -431,7 +442,8 @@
 <body id="top">
   <div class="wrap">
     <header class="topbar">
-      <a class="brand" href="#top"
+      <a class="brand"
+         href="#top"
          aria-label="Amelia, back to top">
         Amelia<span>.</span>
       </a>
@@ -440,7 +452,9 @@
         <a href="#about">About</a>
         <a href="#learning">Learning</a>
         <a href="#projects">Projects</a>
-        <a href="https://github.com/Amelia-W-1">GitHub &#8599;</a>
+        <a href="https://github.com/Amelia-W-1">
+          GitHub Profile &#8599;
+        </a>
       </nav>
     </header>
 
@@ -472,8 +486,10 @@
 
         <div class="visual">
           <div class="visual-heading">
-            <span><span class="dot"></span>Making connections</span>
-            <span>01 / 02</span>
+            <span>
+              <span class="dot"></span>Making connections
+            </span>
+            <span>Networking</span>
           </div>
 
           <svg viewBox="0 0 390 255"
@@ -531,12 +547,13 @@
         <span>Web development</span>
       </div>
 
-      <section class="section" id="about"
+      <section class="section"
+               id="about"
                aria-labelledby="about-title">
         <div class="section-head">
           <div>
-            <p class="eyebrow">01 / About me</p>
-            <h2 id="about-title">Ideas into practice.</h2>
+            <p class="eyebrow">01 / Introduction</p>
+            <h2 id="about-title">About Me</h2>
           </div>
         </div>
 
@@ -549,6 +566,7 @@
 
           <div id="learning">
             <p class="eyebrow">Current learning</p>
+
             <ul class="learning-list">
               <li>TCP and UDP sockets</li>
               <li>Wireshark analysis</li>
@@ -559,13 +577,15 @@
         </div>
       </section>
 
-      <section class="section" id="projects"
+      <section class="section"
+               id="projects"
                aria-labelledby="projects-title">
         <div class="section-head">
           <div>
-            <p class="eyebrow">02 / Course projects</p>
-            <h2 id="projects-title">Learning by building.</h2>
+            <p class="eyebrow">02 / Practical work</p>
+            <h2 id="projects-title">Course Projects</h2>
           </div>
+
           <p class="section-note">
             Practical work in networking and distributed computing.
           </p>
@@ -618,12 +638,15 @@
 
       <section class="closing" aria-labelledby="github-title">
         <div>
-          <h2 id="github-title">Find me on GitHub.</h2>
-          <p>My repositories and the work behind these projects.</p>
+          <h2 id="github-title">Website Source</h2>
+          <p>
+            Browse the HTML and CSS for this page in my GitHub repository.
+          </p>
         </div>
 
-        <a class="button" href="https://github.com/Amelia-W-1">
-          Visit my profile &#8599;
+        <a class="button"
+           href="https://github.com/Amelia-W-1/Amelia-W-1.github.io">
+          View website source &#8599;
         </a>
       </section>
     </main>
